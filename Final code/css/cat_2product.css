@@ -1,0 +1,101 @@
+@charset "utf-8";
+
+/*
+    Assignment
+    Catogory's 2 Products layout styles
+    Author: Natalie Chan Ying Xuan
+    Filename: cat_product.css
+
+
+*/
+body>h1{
+    font-size: 80px;
+    text-align:center;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    padding-top:0.5em; 
+    letter-spacing: 50px; 
+    text-shadow: 4px 4px rgb(128, 126, 126);   
+}
+
+body>h2{
+    font-size: 50px;
+    text-align:center;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    padding-top:0.5em; 
+    color:rgb(39,78,19);
+}
+
+a div.productInfo{
+    float:left;
+    width:30%;
+    margin-left:10%;
+    margin-right:10%;
+    height:30em;
+    box-sizing: border-box;
+    margin-top:4em;
+    margin-bottom:6em;
+    border:3px solid rgb(126, 126, 126);
+    border-radius:20px;
+    background-color:rgb(156, 175, 136);
+    padding:2%;
+    transform:scale(1.1) translateY(0px);
+    transition: 0.2s;
+}
+
+a div.productInfo:hover{
+    float:left;
+    width:34%;
+    margin-left:8%;
+    margin-right:8%;
+    height:32em;
+    box-sizing: border-box;
+    margin-top:3em;
+    margin-bottom:5em;
+    border:3px solid rgb(126, 126, 126);
+    border-radius:20px;
+    background-color:rgba(156, 175, 136,0.4);
+    padding:3%;
+}
+
+div.productInfo img{
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 88%;
+}
+
+.productName{
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    font-size:22px;
+    line-height:1.8em;
+    text-align:center;
+    padding-top:1em;
+    padding-bottom:1em;
+}
+
+.price{
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    font-size:2.0em;
+    text-align:center;
+}
+
+.productInfo>p{
+    text-align:center;
+    padding-top:25px;
+    font-size:15px;
+}
+
+.productInfo>p:hover{
+    text-align:center;
+    padding-top:22px;
+    font-size:18px;
+    color:rgb(107, 140, 74);
+}
+
+.footer{
+    clear:both;
+}
+
+
+
+

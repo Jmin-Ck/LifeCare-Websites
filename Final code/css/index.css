@@ -1,0 +1,578 @@
+/* Author: Chak Jia Min
+   Filename: Index css */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+@font-face {
+    font-family: heligthon;
+    src: url(../font/heligthon-signature/Heligthon\ Signature.otf);
+}
+
+@font-face {
+    font-family: alegreya;
+    src: url(../font/alegreya/Alegreya-Regular.ttf);
+}
+
+/* 
+Color pallete:
+#463E47 (font color)
+#cbd5c0 (body background color)
+#9CAF88 (sub element color)
+#a2a2a2 (img slider button color)
+#A7B688 (cart hover color)
+#362D2B
+#ffffff (hover color)
+#696969  */
+
+/* Universal Designs */
+html{
+    background: url(../images/background/background.jpg) center center / cover no-repeat fixed;
+    height: 100%;
+}
+
+body {
+    margin: 0px auto;
+    min-height: 100%;
+    min-width: 320px;
+    max-width: 1024px;
+    width: 100%;
+    background-color:#cbd5c0 ;
+}
+
+a:link, a:visited, a:hover, a:active{
+    text-decoration: none;
+    color:#463E47;
+}
+
+h1 {
+    font-family: heligthon, Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    margin-top: 10px;
+    color:#463E47;
+}
+
+ul {
+    list-style-type: none;
+}
+
+.products h1, .matters h1, .review h1, .video h1{
+    font-size: 100px;
+    margin-top: 60px;
+    margin-bottom: 10px;
+}
+
+
+/*Shopping cart & User icons  */
+.upper-icon{
+    margin-left: 900px;
+}
+
+.upper-icon img{
+    padding-top: 1em;
+    padding-right: 0.2em;
+}
+
+/* Music */
+.music{
+    opacity: 0.8;
+    clear: both;
+    float: right;
+    display: flex;
+    margin: auto;
+    margin-top: 20px;
+}
+
+
+
+/* Logo & Website Name */
+.logo{
+    float: left;
+    display: flex; 
+}
+
+.logo-title h1{
+    font-size: 1.5em;
+    clear: right;
+    display: flex;
+    padding-left: 0.3em;
+}
+
+.title{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    margin-left: 25%;
+}
+
+
+
+/* Horizontal Navigation list */
+nav.navbar {
+    margin-top: 25px;
+    background-color: #9CAF88;
+    text-align: center;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    font-weight: bolder;
+    min-height: 2em;
+}
+
+nav.navbar li {
+    display: block;
+    line-height: 2em;
+}
+
+nav.navbar a {
+    display: block;
+    font-size: 1em;
+}
+
+nav.navbar a:hover, nav.navbar a:active{
+    color: #FFFFFF;
+}
+
+/* Main Menu  */
+ul.main{
+    display: block;
+}
+
+a.submenu{
+    background-color: #819171;
+}
+
+/* Submenu */
+ul.sub-1 {
+    width:100%;
+}
+
+/* Pulldown Menu */
+ul.sub-1{
+    display: none;
+}
+
+a.submenu:hover+ul.sub-1 , ul.sub-1:hover{
+    display:block;
+}
+
+
+
+/* bestsellers */
+.homepage-bestsellers{
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.products .box-container{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.products .box-container .box{
+    flex: 1 1 10rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+    border-radius: .5rem;
+    border:.1rem solid rgba(0,0,0,.1);
+    position: relative;
+}
+
+.products .box-container .box .image{
+    position: relative;
+    text-align: center;
+    padding-top: 2rem;
+    overflow: hidden;
+}
+
+.products .box-container .box:hover .image img{
+    transform: scale(1.1);
+}
+
+.products .box-container .box .image .icon-cart{
+    position: absolute;
+    bottom:-7rem; left:0; right:0;
+    display: flex;
+}
+
+.products .box-container .box:hover .image .icon-cart{
+    bottom: 0;
+}
+
+.products .box-container .box .image .icon-cart a{
+    height: 5rem;
+    line-height: 5rem;
+    width: 100%;
+    text-align: center;
+    left: 30px;
+    background-color: #9CAF88;
+}
+
+.products .box-container .box .image .icon-cart a:hover{
+    background-color: #A7B688;
+}
+
+.products .box-container .box .content{
+    padding: 2rem;
+    text-align: center;
+}
+
+.products .box-container .box .content h3{
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.5rem;
+    color:#463E47;
+}
+
+.products .box-container .box .content .price{
+    font-family:Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+    font-weight: bolder;
+    padding-top: 10px;
+}
+
+
+
+/* matters */
+.icon-cont{
+    /* background-color: #C3CDBF; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4rem;
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+    margin-left: 5rem;
+    margin-right: 5rem;
+}
+
+.icon-cont .icons{
+    background-color: #ffffff ;
+    border: 1rem solid rgba(0,0,0,.1);
+    padding: .5rem;
+    display: flex;
+    align-items: center;
+    flex: 1 1 20rem;
+}
+
+.icon-cont .icons img{
+    margin-right: 2rem;
+}
+
+.icon-cont .icons .info h3{
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    color: #362D2B;
+    padding-bottom: .5rem;
+    font-size: 2rem;
+}
+
+
+
+/* review */
+.review .cont{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin: 0 5rem 5rem 5rem;
+}
+
+.review .cont .boxes{
+    flex: 1 1 20rem;
+    box-shadow: 0 .5rem 1.5rem rgba(0,0,0,.1);
+    border-radius: 1rem;
+    position: relative;
+}
+
+.review .cont .boxes .quote-right{
+    position: absolute;
+    bottom: .5rem; right: 3rem;
+}
+
+.review .cont .boxes p{
+    color: #362D2B;
+    font-size: 1rem;
+    line-height: 1.5rem;
+    padding-top: 2rem;
+    margin-left: 1rem;
+    margin-right: 1rem;
+}
+
+.review .cont .boxes .stars{
+    margin-left: 1rem;
+    margin-top: 1rem;
+}
+
+.review .cont .boxes .user{
+    display: flex;
+    align-items: center;
+    padding-top: 2rem;
+}
+
+.review .cont .boxes .user img{
+    margin-left: 1rem;
+    margin-right: 1rem;
+    margin-bottom: 1rem;
+}
+
+.review .cont .boxes .user h3{
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    color: #696969;
+}
+
+/* video */
+video{
+    display: block;
+    width: 100%;
+    padding: 30px 90px;
+    margin-bottom: 50px;
+}
+
+/* track styles */
+::cue{
+    text-shadow: 1px 1px 3px black;
+    color: #758467;
+    background: transparent;
+    font-size: 1em;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif
+}
+
+::cue(.Title){
+    font-size: 2em;
+}
+
+
+
+/* footer */
+.footer{
+    background-color: #819171;
+    padding: 50px 0 30px 0;
+    color: #463E47;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.3rem;
+    font-weight: bolder;
+}
+
+.container{
+    max-width: 1024px;
+    margin: auto;
+}
+
+.footer-row{
+   display:flex; 
+   flex-wrap:wrap;
+}
+
+.footer-col{
+    width: 33%;
+    padding: 0 15px;
+}
+
+.footer-col h4 {
+    font-size: 1.8rem;
+    font-weight: bolder;
+    position: relative;
+    
+}
+
+.footer-col ul li:not(:last-child){
+    margin-bottom: 10px;
+}
+
+.footer-col ul li a{
+    display: block;
+    transition: all 0.3s ease;
+}
+
+.footer-col ul li a:hover{
+    color: #FFFFFF;
+    padding-left: 10px;
+}
+
+.footer-col ul {
+    padding-top: 15px;
+}
+
+.footer-col li{
+    padding-top: 10px;
+}
+
+.footer .contact_links img{
+    padding-right: 5px;
+}
+
+.footer .contact_links img:hover{
+    transform: scale(1.1);
+}
+
+#copyright {
+    text-align: center;
+    font-style: italic;
+}
+
+
+
+
+/* Mobile Potrait Styles */
+@media only screen and (max-width: 480px){
+    nav.navbar a{
+        font-size: 1em;
+        line-height: 2.2em;
+    }
+    
+    .upper-icon{
+        margin-left: auto; 
+    }
+
+    .music{
+        margin-right: 10px;
+        margin-bottom: 20px;
+    }
+    .title{
+        margin-left: 3px;
+    }
+
+    .logo{
+        width:77px;
+        height:70px;
+    }
+
+    .logo-title{
+        font-size: 3em;
+    }
+
+    .products h1, .matters h1, .review h1, .video h1{
+        font-size: 4em;
+    }
+
+    .homepage-bestsellers{
+        margin-left: 0.5em;
+        margin-right: 5rem;
+    }
+    
+    .icon-cont{
+        padding-top: 1.5rem;
+        padding-bottom: 1.5rem;
+        margin-left: 1rem;
+        margin-right: 1rem;
+    }
+
+    .review .cont{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1.5rem;
+        margin: 0 1rem 3rem 1rem;
+    }
+
+    .review .cont .boxes .quote-right{
+        position: absolute;
+        bottom: .3rem; right: 1rem;
+    }
+
+    video{
+        padding:15px;
+    }
+
+    .footer-col {
+        width: 100%;
+    }  
+   
+}
+
+
+/* Tablet Styles */
+@media only screen and (min-width: 481px){
+    .upper-icon{
+        margin-left: auto;  
+    }
+
+    .music{
+        margin-bottom: 20px;
+    }
+    .title{
+        margin-left: 3em;
+    }
+
+    .logo-title{
+        font-size: 4em;
+        padding-left: 0.2em;
+    }
+
+    .logo{
+        width: 117px;
+        height: 110px;
+    }
+
+    ul.main > li{
+        float: left;
+        position: relative;
+        width: 20%;
+    }
+
+    ul.sub-1 {
+        background-color:#9CAF88;
+        position: absolute;
+        width:100%;
+    }
+
+    ul.sub-1 {
+        display: block;
+        position: relative;
+        width: 100%;
+    }
+
+    nav.navbar::after{
+        clear: both;
+        content: "";
+        display: table;
+    }
+
+    nav.navbar{
+       font-size: 1.3em;
+    }
+
+    .footer-col {
+        width: 50%;
+    }
+}
+
+/* Desktop Styles */
+@media only screen and (min-width: 769px){
+    .upper-icon{
+        margin-left: auto;  
+    }
+    .title{
+        margin-left: 17em;
+    }
+
+    .logo-title{
+        font-size: 4.5em;
+        padding-left: 0.2em;
+    }
+
+    ul.sub-1 {
+        display: block;
+        position: relative;
+        width: 100%;
+    }
+
+    nav.navbar::after{
+        clear: both;
+        content: "";
+        display: table;
+    }
+
+    .footer-col{
+        width: 25%;
+        margin-bottom: 30px;
+        margin-left: 40px;
+    }
+
+}
+
+
+
+
+
+

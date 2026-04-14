@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeCare</title>
+    <link rel="icon" type="image/x-icon" href="../images/icon/lifecare_icon.png">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/paymentPage.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+    <div class="cartNav">
+        <a href="../index.html"><img src="../images/icon/lifecare_icon.png" alt="home"></a>                
+        <div class="homeButton">
+            <a href="../index.html">HOME</a>
+        </div>
+    </div>
+    <main>
+        <h1>PAYMENT TYPE</h1>
+        <div class="payment-buttons">
+            <button class="payment-button" id="creditCardButton">ADD CREDIT/DEBIT CARD</button>
+            <div class="or">Or</div>
+            <button class="payment-button" id="touchNGoButton">Touch N GO</button>
+        </div>
+    </main>
+    <script src="../js/paymentPage.js"></script>
+    <script>
+        document.getElementById('creditCardButton').addEventListener('click', function() {
+            window.location.href = 'cardPage.html'; // Replace with the actual URL of your credit card page
+        });
+
+        document.getElementById('touchNGoButton').addEventListener('click', function() {
+            window.location.href = 'touchNGoPage.html'; // Replace with the actual URL of your Touch N GO page
+        });
+
+    </script>
+</body>
+</html>

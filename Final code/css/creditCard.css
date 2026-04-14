@@ -1,0 +1,79 @@
+.payHeader .payUpperIcon {
+  display: flex;
+  justify-content: space-between;
+  background-color: rgb(189, 189, 189);
+  align-items: center;
+}
+
+.payPageLogo a {
+  font-size: 40px;
+  margin-top: 10px;
+  padding-left: 10px;
+  text-decoration: none;
+  color: rgb(100, 98, 95);
+}
+.h1form {
+  font-family: Georgia, 'Times New Roman', Times, serif;
+}
+form {
+  display: grid;
+  grid-template-columns: 100%;
+  grid-gap: 10px;
+  background-color: #ccc;
+  width: 400px;
+  margin: 30px auto;
+  padding: 20px;
+  border-radius: 5px;
+  font-family: 'Courier New', Courier, monospace;
+}
+.two input#cvv {
+  width: 80%;
+  overflow: hidden !important;
+}
+form input {
+  background: snow;
+  border-radius: 5px;
+  padding-top: 0px;
+  margin-top: 1px;
+  height: 30px;
+  font-family: 'Courier New', Courier, monospace;
+}
+
+form input[type="month"], form input[type="tels"] {
+  width: 190px; 
+}
+
+form label {
+  padding-bottom: 1px;
+  margin-bottom: 1px;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: 10px;
+  width: 400px;
+}
+
+button {
+  padding: 10px;
+  border-radius: 5px;
+}
+
+form h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  font-size: large;
+}
+
+.success-message {
+  display: flex;
+  justify-content: center;
+  font-size: large;
+  background-color: #c8ecaf;
+  width: 400px;
+  margin: 10px auto;
+  text-align: center;
+  padding: 30px;
+  border-radius: 15px;
+}

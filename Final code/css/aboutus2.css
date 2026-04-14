@@ -1,0 +1,115 @@
+/* Banner */
+
+.banner {
+  height: 300px;
+  background-color: #cddc64; 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.banner h1 {
+  font-size: 90px;
+}
+
+/* Image Map */
+
+.image-map-container {
+  position: relative;
+}
+
+.image-map-links {
+  position: absolute;
+  z-index: 2;
+  width: 100%;
+  bottom: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  align-items: center;
+  text-align: center;
+}
+
+.image-map-links a {
+  padding: 20px;
+  font-size: 1.5rem;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  font-weight: bold;
+}
+
+/* Arrow */
+
+.arrow {
+  margin: 20px;
+  margin-left: auto;
+  width: 80px;
+  display: block;
+}
+
+.arrow img {
+  width: 100%;
+}
+
+.icons {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 20px;
+}
+
+.icons-item {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.icons img {
+  max-width: 50px;
+  width: 100%;
+  object-fit: contain;
+  background-color: #cddc64;
+  border-radius: 50%;
+  aspect-ratio: 1 / 1;
+  padding: 10px;
+}
+
+.centered-texts {
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  text-align: center;
+
+  gap: 20px;
+}
+
+.centered-texts h2 {
+  font-size: 1.7rem;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.centered-texts h3 {
+  font-size: 1.5rem;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+
+.centered-texts p {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.centered-texts-banner {
+  width: 100%;
+  height: 100px;
+  object-fit: cover;
+  margin: 0px;
+  
+}
+
+@media only screen and (max-width: 600px) {
+  .image-map-links a {
+    font-size: 1rem;
+  }
+}

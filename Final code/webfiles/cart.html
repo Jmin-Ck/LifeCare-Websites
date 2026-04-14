@@ -1,0 +1,60 @@
+<!-- Jaya Hakim Prajna: Cart page -->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>LifeCare</title>
+        <link rel="icon" type="image/x-icon" href="../images/icon/lifecare_icon.png">
+        <link rel="stylesheet" href="../css/reset.css">
+        <link rel="stylesheet" href="../css/index.css">
+        <link rel="stylesheet" href="../css/cart.css">
+        
+    </head>
+
+    <body>
+        <div class="cartNav">
+            <a href="../index.html"><img src="../images/icon/lifecare_icon.png" alt="home"></a>                
+            <div class="homeButton">
+                <a href="../index.html">HOME</a>
+            </div>
+        </div>
+        <main class="bigBigBigContainer">
+            <div class="yourCart">                
+                <h1>Your Cart</h1>
+            </div>
+            <div class="cartContainerHeader">            
+                <div class="header">Item Name</div>
+                <div class="header">Price</div>
+                <div class="header">Quantity</div>
+                <div class="header">Total</div>
+            </div>
+            <div class="bigBigContainer">                
+            </div>
+        </main>
+
+        <div class="checkOutContainer">                        
+            <div class="grandTotalContainer">
+                Total
+            </div>
+            <div class="grandTotal">
+                <!--Here the grand total will be printed from javascript.-->
+            </div>
+            <div class="checkoutButton">
+                <a id="checkoutLink" href="../webfiles/checkOutPage.html">Check Out</a>            
+            </div>
+        </div>
+    </body>
+    <script src="../js/cart.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const checkoutLink = document.getElementById('checkoutLink');
+            const cartItems = JSON.parse(localStorage.getItem('cartItems')) || [];
+            if (cartItems.length === 0) {
+                checkoutLink.classList.add('disabled');
+                checkoutLink.href = '#'; // Set href to '#' to prevent navigation
+            }
+        });
+    </script>
+</html>

@@ -1,0 +1,180 @@
+.feedback {
+  padding: 30px;
+}
+
+.feedback h3 {
+  font-family: heligthon, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.feedback article {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.feedback article a {
+  text-decoration: underline !important;
+}
+
+.question {
+  background-color: #cddc64;
+  color: rgb(70, 62, 71);
+  text-align: center;
+  outline: none;
+  cursor: pointer;
+  padding: 1rem;
+  width: 100%;
+  border: none;
+  font-size: 1.3rem;
+  transition: 0.4s;
+  font-family: alegreya, Georgia, "Times New Roman", Times, serif;
+  font-weight: bolder;
+  border-radius: 10px;
+  margin-bottom: 10px;
+}
+
+.open,
+.question:hover {
+  background: rgba(51, 125, 77, 0.3);
+}
+
+.answer {
+  padding: 0;
+  transition: max-height 0.3s;
+  max-height: 0;
+  overflow: hidden;
+}
+
+.answer-text {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+  gap: 20px;
+  text-align: center;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.answer-text a {
+  font-weight: bold;
+  font-family: alegreya, Georgia, "Times New Roman", Times, serif;
+}
+
+.contactus {
+  padding: 10px 0;
+}
+
+.contactus-box {
+  display: grid;
+  grid-template-columns: 4fr 8fr;
+  gap: 20px;
+}
+
+.contact-details {
+  background-color: #819171;
+  padding: 30px;
+  background-color: white;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: linear-gradient(
+    0deg,
+    rgb(129 145 113 / 0%),
+    rgba(51, 125, 77, 0.44)
+  );
+  filter: drop-shadow(2px 4px 6px black);
+}
+
+.contact-detail {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.contact-detail img {
+  max-width: 50px;
+  width: 100%;
+  filter: brightness(0) saturate(100%) invert(100%) sepia(0%) saturate(0%)
+    hue-rotate(299deg) brightness(106%) contrast(101%);
+}
+
+.contact-details * {
+  color: white;
+}
+
+.sidebar {
+  gap: 0;
+}
+
+.sidebar a {
+  color: white;
+  padding: 15px;
+  padding-left: 0;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.7);
+
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  transition: 0.3s transform;
+}
+
+.sidebar a:hover {
+  transform: translateX(5px);
+}
+
+.contactus h3 {
+  padding: 30px 0;
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  width: 100%;
+  padding: 20px;
+  align-items: flex-start;
+  border-radius: 10px;
+  background-color: white;
+  filter: none;
+}
+
+label {
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input,
+textarea {
+  margin-bottom: 10px;
+  padding: 10px;
+  font-size: 0.9rem;
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid rgb(70, 62, 71);
+  outline: none;
+}
+
+textarea {
+  min-height: 250px;
+  resize: vertical;
+}
+
+input[type="submit"] {
+  width: auto;
+  border: none;
+  margin: 0 auto;
+  padding: 15px 30px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+@media only screen and (max-width: 992px) {
+  .contactus-box {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,182 @@
+/*
+    Assignment
+    Each Products with description layout styles
+    Author: Natalie Chan Ying Xuan
+    Filename: productdesc.css
+
+*/
+
+div.productInfo{
+    width:90%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-bottom:8em;
+    margin-top:3em;
+}
+
+img.mainpic{
+    margin-right:8%;
+    margin-top:2%;
+    margin-left:3%;
+    width:30%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    float:left
+}
+
+.productName{
+    font-size:37px;
+    margin-bottom:0.5em;
+    line-height:1.3em;
+    text-align:left;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.price{
+    font-size:50px;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    color:rgba(0,0,0,0.8);
+    margin-bottom:0.5em;
+}
+
+.cart_btn{
+    font-size:18px;
+    display:block;
+    text-align:center;
+    float:right;
+}
+
+.cart_btn:hover{
+    font-size:18px;
+    color:rgb(107, 140, 74);
+    display:block;
+    text-align:center;
+    float:right;
+}
+
+main>h1{
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    font-size:30px;
+    margin-bottom:1em;
+    margin-left:4%;
+    text-align:left;
+}
+
+main>h2{
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    font-size:45px;
+    text-align:center;
+    padding-bottom:1em;
+    line-height:1.3em;
+    color:rgba(0,0,0,0.7);
+}
+
+div.top{
+    width:84%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:2%;
+    margin-bottom:7em;
+}
+
+div.topLeft{
+    float:left;
+    width:50%;
+}
+
+div.topLeft p{
+    font-size:18px;
+    color:rgba(0,0,0,0.6);
+    text-align:justify;
+    line-height:2.2em;
+    float:left;
+    padding-bottom:1em;
+}
+
+img.topRight{
+    width:40%;
+    margin-left:8%;
+    margin-top:2%;
+    margin-bottom:2%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform:scale(1.1) translateY(0px);
+    transition: 0.2s;
+}
+
+img.topRight:hover{
+    width:42%;
+    margin-left:7%;
+    margin-top:1%;
+    margin-bottom:1%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+div.bottom{
+    width:84%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-bottom:12em;
+    
+}
+
+img.bottomLeft{
+    float:left;
+    width:40%;
+    margin-left:3%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform:scale(1.1) translateY(0px);
+    transition: 0.2s;
+}
+
+img.bottomLeft:hover{
+    float:left;
+    width:42%;
+    margin-left:2%;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform:scale(1.1) translateY(0px);
+    transition: 0.2s;
+}
+
+div.bottomRight p{
+    margin-left:57%;
+    margin-top:2%;
+    font-size:18px;
+    color:rgba(0,0,0,0.6);
+    line-height:2.2em;
+    text-align:justify;
+}
+
+
+.input-group {
+    display: flex;
+    float:none;
+}
+  
+button{
+    outline: none;
+    border: none;
+    padding: 22px;
+    font-size: 20px;
+}
+  
+input {
+    outline: none;
+    border: none;
+    padding: 22px;
+    font-size: 20px;
+    width: 20%;
+    text-align: center;
+}
+
+button#decrement{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+
+button#increment{
+    border-top-right-radius:10px;
+    border-bottom-right-radius:10px;    
+}
+
+.footer{
+    clear:both;
+}

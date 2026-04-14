@@ -1,0 +1,305 @@
+<!-- MABIKA NYASHA: FEEDBACK PAGE -->
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="author" content="MABIKA NYASHA" />
+    <title>Feedback | LifeCare</title>
+    <link rel="icon" type="image/x-icon" href="../images/icon/lifecare_icon.png" />
+    <link rel="stylesheet" href="../css/reset.css" />
+    <link rel="stylesheet" href="../css/index.css" />
+    <link rel="stylesheet" href="../css/feedback.css" />
+
+    <style>
+      p {
+        background-image: url(background.jpg);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <p style="background-image: url(background.jpg)"></p>
+      <!-- <img src="background.jpg" alt="flowers"/> -->
+
+      <div class="upper-icon">
+        <a href="reg.html"><img src="../images/icon/user.png" alt="user" /></a>
+        <a href="cart.html"><img src="../images/icon/shopping cart.png" alt="cart" /></a>
+        <div class="music">
+          <audio controls autoplay muted loop>
+            <source
+              src="../audio/1 Minute Relaxing Music - Peaceful Ambient - Stress Relief - Nature Background - Meditation (C1wFmXGPbUg).ogg"
+              type="audio/ogg"
+            />
+            <source
+              src="../audio/1 Minute Relaxing Music - Peaceful Ambient - Stress Relief - Nature Background - Meditation (C1wFmXGPbUg).mp3"
+              type="audio/mp3"
+            />
+            This browser does not support HTML5 audio
+          </audio>
+        </div>
+      </div>
+
+      <div class="title">
+        <div class="logo">
+          <!-- Image Map -->
+          <img src="../images/icon/lifecare_icon.png" alt="icon" usemap="#iconmap"/>
+          <map name="iconmap">
+            <area shape="default" coords="0,0,130,137" href="../index.html" />
+          </map>
+        </div>
+        <div class="logo-title">
+          <h1><a href="../index.html">LifeCare</a></h1>
+        </div>
+      </div>
+    </header>
+
+    <nav class="navbar">
+      <ul class="main">
+        <li>
+          <a href="../Health/Health.html" class="submenu">Health</a>
+          <ul class="sub-1">
+            <li><a href="../Health/Immunity.html">Immunity</a></li>
+            <li><a href="../Health/Digestion.html">Digestion</a></li>
+            <li><a href="../Health/Detox.html">Detox</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="../Senior/Senior.html" class="submenu">Senior</a>
+          <ul class="sub-1">
+            <li><a href="../Senior/cardiovascular.html">Cardiovascular</a></li>
+            <li><a href="../Senior/cholesterol.html">Cholesterol</a></li>
+            <li><a href="../Senior/immunitySupport.html">Immunity Support</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="../Food/Food.html" class="submenu">Food</a>
+          <ul class="sub-1">
+            <li><a href="../Food/Honey.html">Honey</a></li>
+            <li><a href="../Food/Drinks.html">Drinks</a></li>
+            <li><a href="../Food/Vinegar.html">Vinegar</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="aboutus-landing.html" class="submenu">About Us</a>
+          <ul class="sub-1">
+            <li><a href="ourcompany.html">Our Company</a></li>
+            <li><a href="materials.html">Our Materials</a></li>
+            <li><a href="stores.html">Our Stores</a></li>
+          </ul>
+        </li>
+
+        <li>
+          <a href="faq.html" class="submenu">FAQ</a>
+          <ul class="sub-1">
+            <li><a href="feedback.html">Feedback</a></li>
+          </ul>
+        </li>
+      </ul>
+    </nav>
+
+
+    <main>
+      <div class="feedback">
+        <h2>Feedback</h2>
+        <article>
+          <p>
+            Thank you for your interest in LifeCare. Please know we read all the messages sent to us. 
+            However, due to the large volume of messages we recive you may not get a personal response.
+          </p>
+        </article>
+
+        <button class="question">Health Medicine</button>
+        <div class="answer">
+          <div class="answer-text">
+            <p>
+              Our Health Division provides innovative solutions for areas such as
+              Immunity, Digestion and Detox.
+            </p>
+
+            <a href="#form">Contact Us</a>
+          </div>
+        </div>
+
+        <button class="question">Senior Medicine</button>
+        <div class="answer">
+          <div class="answer-text">
+            <p>
+              The field of Senior brings our most respected consumer some of the best known
+              product for the field of Cardiovascular, Cholesterol and Immunity support.
+            </p>
+
+            <a href="#form">Contact Us</a>
+          </div>
+        </div>
+
+        <button class="question">Our Food</button>
+        <div class="answer">
+          <div class="answer-text">
+            <p>
+              LifeCare's Food Division helps to make sure we are delivering fresh and good quality
+              food products such as Honey, Drinks and Vinegar.
+            </p>
+
+            <a href="#form">Contact Us</a>
+          </div>
+        </div>
+
+        <button class="question">Sustainability</button>
+        <div class="answer">
+          <div class="answer-text">
+            <p>
+              In the sustainability area you can read more about our economic,
+              ecological and social challenges and opportunities.
+            </p>
+
+            <a href="#form">Contact Us</a>
+          </div>
+        </div>
+
+        <button class="question">Procurement and Suppliers</button>
+        <div class="answer">
+          <div class="answer-text">
+            <p>
+              In the Procurement area you will find general information about the procurement organization, 
+              sustainability in supplier management as well as valuable information for suppliers.
+            </p>
+
+            <a href="#form">Contact Us</a>
+          </div>
+        </div>
+
+        <script>
+          var question = document.getElementsByClassName("question");
+          var i;
+
+          for (i = 0; i < question.length; i++) {
+            question[i].addEventListener("click", function () {
+              this.classList.toggle("open");
+              var answer = this.nextElementSibling;
+
+              if (answer.style.maxHeight) {
+                answer.style.maxHeight = null;
+              } else {
+                answer.style.maxHeight = answer.scrollHeight + "px";
+              }
+            });
+          }
+        </script>
+
+        <div class="contactus" id="form">
+          <h3>Contact Us</h3>
+
+          <div class="contactus-box">
+            
+
+            <div class="contact-flex">
+              <div class="contact-details">
+                <h2>Contact Details</h2>
+
+                <p>You can reach us through any of the options below:</p>
+
+                <div class="contact-detail">
+                  <img src="../images/icon/location.png" alt="" />
+                  <p><a href="stores.html">Location</a></p>
+                </div>
+
+                <div class="contact-detail">
+                  <img src="../images/icon/phone.png" alt="" />
+
+                  <p><a href="tel:0123456789">+123456789</a></p>
+                </div>
+
+                <div class="contact-detail">
+                  <img src="../images/icon/mail_.png" alt="" />
+
+                  <p><a href="mailto:lifecare@gmail.com">lifecare@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="contact-details sidebar">
+                <h2>Quick Links</h2>
+                <a href="ourcompany.html">Our Company</a>
+                <a href="aboutus-landing.html">About Us</a>
+                <a href="cart.html">Cart</a>
+                <a href="faq.html">FAQ</a>
+                <a href="privacypolicy.html">Privacy Policy</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <article>
+          <p>
+            People vary in their biological reactions to natural medicinal products.
+            This is why not all adverse reactions associated with
+            the use of natural medicinal products can be detected, not even by the most comprehensive clinical trials.
+            Capturing as many of these adverse reactions, however rare they may
+            be in absolute terms, from worldwide and traditional sources is of paramount
+            importance for continued patient and natural medicinal drug safety.
+          </p>
+          <br />
+          <p>
+            If you want to report a side effect or quality complaint, please
+            contact your healthcare professional (e.g. physician or pharmacist)
+            or your local health authority.
+          </p>
+          <br />
+          <p>
+            Reports can also be made on our
+            <a href="">Side Effect Reporting website</a>.
+          </p>
+          <br />
+          <p>
+            LifeCare respects your right to privacy while using our websites. We
+            take the protection of personal data very seriously and will only
+            collect, process, and use any personal data that you provide in this
+            contact form in accordance with our
+            <a href="privacypolicy.html">data privacy policy</a>.
+          </p>
+        </article>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+          <div class="footer-row">
+              <div class="footer-col">
+                  <h4>Help</h4>
+                  <ul>
+                      <li><a href="../webfiles/faq.html">FAQ</a></li>
+                      <li><a href="../webfiles/feedback.html">Feedback</a></li>
+                      <li><a href="../webfiles/stores.html">Location</a></li>
+                  </ul>
+              </div>
+              <div class="footer-col">
+                  <h4>Contact Us</h4>
+                  <ul>
+                      <li><a href="tel:0123456789"> +123456789</a></li>
+                      <li><a href="mailto:lifecare@gmail.com"> lifecare@gmail.com</a></li>
+                  </ul>
+              </div>
+              <div class="footer-col">
+                  <h4>Follow Us</h4>
+                      <div class="contact_links">
+                          <a href="https://www.facebook.com"><img src="../images/icon/facebook.png" alt="facebook"></a>
+                          <a href="https://www.instagram.com"><img src="../images/icon/instagram.png" alt="instagram"></a>
+                          <a href="https://twitter.com"><img src="../images/icon/twitter.png" alt="twitter(X)"></a>
+                      </div>
+                  </ul>
+              </div>
+          </div>
+      </div>
+      <div id="copyright">
+          <small>All rights reserved &copy; Eu Yan Sang</small>
+      </div>   
+  </footer>
+
+    <script src="../js/form.js"></script>
+  </body>
+</html>

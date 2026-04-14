@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeCare</title>
+    <link rel="icon" type="image/x-icon" href="../images/icon/lifecare_icon.png">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/checkOutPage.css">    
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+<body>
+  <div class="cartNav">
+    <a href="../index.html"><img src="../images/icon/lifecare_icon.png" alt="home"></a>                
+    <div class="homeButton">
+        <a href="../index.html">HOME</a>
+    </div>
+  </div>
+      <div class="checkOutPage">
+        <div class="orderSummary">
+          <h5>ORDER SUMMARY</h5>          
+          <div class="orderTotal"></div>
+          <div class="paymentDetails"></div>
+        </div>
+        <div class="checkoutForm">
+            <h5>Delivery Address</h5>
+            <form>
+              <label for="name">Name:</label>
+              <input type="text" id="name" name="name" pattern="[a-zA-Z ]*" required>
+              <label for="phone">Phone Number:</label>
+              <input type="tel" id="phone" name="phone" pattern="[0-9]*" required>
+              <label for="address">Address:</label>
+              <textarea id="address" name="address" rows="4" cols="50" required></textarea>
+            </form>
+        </div>          
+      </div>      
+      <div class="placeOrder">
+        <a href="../webfiles/paymentPage.html">Place Order</a>        
+      </div>
+      <script src="../js/backButton.js"></script>
+      <script src="../js/checkOutPage.js"></script>    
+</body>

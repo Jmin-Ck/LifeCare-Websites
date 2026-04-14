@@ -1,0 +1,139 @@
+[
+    {
+        "id": 1,
+        "name": "EYS Brazilian Green Propolis",
+        "price": 218.00,
+        "image": "images/Product/Propolis.jpg",
+        "html": "Propolis.html",
+        "folder": "Health"
+    },
+    {
+        "id": 2,
+        "name": "Capsules Of Cordyceps Sinensis Mycelia",
+        "price": 142.00,
+        "image": "images/Product/Cordycep.jpg",
+        "html": "Cordycep.html",
+        "folder": "Health"
+        
+    },
+    {
+        "id": 3,
+        "name": "HM Manuka Honey MGO™ 250+",
+        "price": 92.00,
+        "image": "images/Product/Manuka.jpg",
+        "html": "Manuka.html",
+        "folder": "Health"
+    },
+    {
+        "id": 4,
+        "name": "Biotta Digest Juice",
+        "price": 39.90,
+        "image": "images/Product/Digestjuice.jpg",
+        "html": "DigestJuice.html",
+        "folder": "Health"
+    },
+    {
+        "id": 5,
+        "name": "Cumquat Lemon Vinegar",
+        "price": 24.90,
+        "image": "images/Product/LemonVinegar.jpg",
+        "html": "LemonVinegar.html",
+        "folder": "Health"
+    },
+    {
+        "id": 6,
+        "name": "Health D'licious-Hi-Fibre Oat Drink",
+        "price": 32.90,
+        "image": "images/Product/OatDrink.jpg",
+        "html": "OatDrink.html",
+        "folder": "Health"
+    },
+    {
+        "id": 7,
+        "name": "Biotta Breuss Vegetable",
+        "price": 29.90,
+        "image": "images/Product/BreussVege.jpg",
+        "html": "BreussVege.html",
+        "folder": "Health"
+    },
+    {
+        "id": 8,
+        "name": "Biotta Vita 7 Juice",
+        "price": 29.90,
+        "image": "images/Product/VitaJuice.jpg",
+        "html": "Vita7Juice.html",
+        "folder": "Health"
+    },
+    {
+        "id": 9,
+        "name": "Ling Zhi 'Cracked' Spores Capsules",
+        "price": 239.00,
+        "image": "images/Product/LingZhi.jpg",
+        "html": "LingZhi.html",
+        "folder": "Senior"
+    },
+    {
+        "id": 10,
+        "name": "Ling Zhi 'Cracked' Spores Capsules Plus",
+        "price": 288.00,
+        "image": "images/Product/LingZhiPlus.jpg",
+        "html": "LingZhiPlus.html",
+        "folder": "Senior"
+    },
+    {
+        "id": 11,
+        "name": "RYRChol Capsules",
+        "price": 88.00,
+        "image": "images/Product/RYRChol.jpg",
+        "html": "LonganaHoney.html",
+        "folder": "Food"
+    },
+    {
+        "id": 12,
+        "name": "HM Euphoria Longana Honey",
+        "price": 39.90,
+        "image": "images/Product/LonganaHoney.jpg",
+        "html": "Propolis.html",
+        "folder": "Health"
+    },
+    {
+        "id": 13,
+        "name": "HM Wild Flora Honey",
+        "price": 39.90,
+        "image": "images/Product/FloraHoney.jpg",
+        "html": "FloraHoney.html",
+        "folder": "Food"
+    },
+    {
+        "id": 14,
+        "name": "Brown Sugar Longan Red Dates Drink",
+        "price": 36.90,
+        "image": "images/Product/RedDatesDrink.jpg",
+        "html": "RedDatesDrink.html",
+        "folder": "Food"
+    },
+    {
+        "id": 15,
+        "name": "Botanical Beverage Mix Roasted Rice",
+        "price": 36.90,
+        "image": "images/Product/RoastedRice.jpg",
+        "html": "MixRoastedRice.html",
+        "folder": "Food"
+    },
+    {
+        "id": 16,
+        "name": "Passion Fruits Vinegar",
+        "price": 24.80,
+        "image": "images/Product/PassionVinegar.jpg",
+        "html": "PassionVinegar.html",
+        "folder": "Food"
+    },
+    {
+        "id": 17,
+        "name": "EYS Vinigen Premium Apple Vinegar",
+        "price": 89.00,
+        "image": "images/Product/AppleVinegar.jpg",
+        "html": "AppleVinegar.html",
+        "folder": "Food"
+    }
+]

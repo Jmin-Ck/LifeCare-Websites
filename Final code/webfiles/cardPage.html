@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeCare</title>
+    <link rel="icon" type="image/x-icon" href="../images/icon/lifecare_icon.png">
+    <link rel="stylesheet" href="../css/reset.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/creditCard.css">
+    <link rel="stylesheet" href="../css/cart.css    ">
+</head>
+<body>
+    <div class="cartNav">
+        <a href="../index.html"><img src="../images/icon/lifecare_icon.png" alt="home"></a>                
+        <div class="homeButton">
+            <a href="../index.html">HOME</a>
+        </div>
+      </div>
+    </header>
+    <main>        
+        <form>
+            <h1 class="h1form">PAYMENT DETAILS</h1>
+            <label for="name">Person Name</label>
+            <input type="text">
+          
+            <label for="cardnumber">Card number</label>
+            <input type="tel" id="cardnumber" name="cardnumber" inputmode="numeric" pattern="[0-9]*" required>
+          
+            <div class="grid-container">
+                <div class="one">
+                    <label for="expirydate" class="grid-item">Expiry date</label>
+                    <input type="month" id="expirydate" name="expirydate" required>
+                </div>                
+                <div class="two">
+                    <label for="cvv" class="grid-item">CVV</label> <br> 
+                    <input type="tels" id="cvv" name="cvv" inputmode="numeric" pattern="[0-9]*" required>
+                </div>              
+            </div>
+            <button type="submit">Pay</button>
+          </form>
+</main>
+<script src="../js/paymentPage.js"></script>
+</body>

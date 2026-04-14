@@ -1,0 +1,329 @@
+@keyframes mySpinner {
+    from {
+        transform: rotate(0deg);
+    }
+    25% {
+        transform: rotate(-45deg);
+    }
+    50% {
+        transform: rotate(45deg);
+    }
+    to {
+        transform: rotate(360deg)
+    }
+}
+.spinner {
+    animation: mySpinner 1s;
+    animation-iteration-count: infinite;
+}
+
+.cartNav > a{
+    animation: mySpinner 4s;
+    animation-iteration-count: infinite;
+}
+.cartUpperIcon {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cartPageLogo a {
+    font-size: 50px;
+    margin-top: 10px;
+    padding-left: 10px;
+    cursor: pointer;
+    
+}
+
+.yourCart {
+    display: flex;
+    justify-content: center;  
+}
+
+.homeButton {
+    width: 100%;
+    height: 100%;
+    align-items: center;
+    padding-top: 15px;
+    margin: auto;
+    
+}
+
+.homeButton:hover {
+    transform: scale(1, 2);
+    animation: mySpinner 4s;
+    animation-iteration-count: infinite;
+}
+
+.grandTotal, .cartSubTotal {
+    font-weight: 900;
+}
+
+.cartNav {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    display: grid;
+    grid-template-columns: 5% 10% 85%;
+    padding: 15px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+    border-bottom: 1px rgb(177, 177, 177) solid;  
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.cartNav img {
+    width: 100%;
+}
+
+.yourCart h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 3.5rem;
+    color: black;
+    font-weight: bold;
+    padding-top: 10px;
+}
+
+.bigBigContainer {
+    width: 70%;
+    margin: auto;
+}
+
+.bigBigContainer::-webkit-scrollbar {
+    width: 10px;
+    background-color: #f5f5f5;
+}
+
+.bigBigContainer::-webkit-scrollbar-thumb {
+    background-color: #ccc;
+    border-radius: 5px;
+}
+
+.bigBigContainer::-webkit-scrollbar-thumb:hover {
+    background-color: #aaa;
+}
+
+.checkoutButton a {
+    color: white;
+}
+
+.cartContainerHeader {
+    display: grid;
+    grid-template-columns: 40% 20% 20% 20%;
+    grid-template-rows: 60px;
+    max-width: 1024px;
+    margin: auto;
+    width: 70%;
+}
+
+.bigBigContainer {
+    margin-bottom: 400px;
+    max-height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.cartContainerBody:nth-child(odd) {
+    background-color: rgb(180, 192, 180);
+}
+
+.cartContainerBody {
+    
+    display: grid;
+    grid-template-columns: 20% 20% 20% 20% 20%;
+    grid-template-rows: 100px;
+    max-width: 70vw;
+    margin: auto;
+    border-right: 1px solid rgb(201, 201, 201);
+    border-left: 1px solid rgb(201, 201, 201);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.cartContainerBody:last-child {
+    border-bottom: 1px solid rgb(201, 201, 201);
+}
+.wave {
+    position: absolute;
+    border-radius: 50%;
+    background: rgba(167, 255, 206, 0.1);
+    width: 0;
+    height: 0;
+    transition: width 0.5s, height 0.5s, background-color 0.5s;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+}
+
+.wave.animate {
+    width: 1000px;
+    height: 800px;
+    background-color: rgba(0, 0, 0, 0);
+}
+
+.cartContainerBody div, .cartContainerHeader div {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-stretch: expanded;
+}
+
+.cartContainerHeader div.header {
+    border-bottom: 1px solid black;
+}
+
+.cartCheckBox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-stretch: expanded;
+}
+
+.cartItemImage a img {
+    display: flex;
+    width: 60%;
+    margin: auto;
+    justify-content: center;
+}
+
+.cartItemImage a img:hover {
+    transform: scale(1.21);
+}
+
+.cartItemQuantity {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-stretch: expanded;
+}
+
+.cartDecreaseButton {
+    background-color: rgb(230, 139, 139);
+    padding: 5px;
+    border-radius: 100px;
+    font-weight: bold;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.cartQuantityValue {
+    background-color: rgb(255, 255, 255);
+    padding: 5px;
+    border-radius: 100px;
+    font-weight: bold;
+    margin: 5px;
+}
+
+.cartIncreaseButton {
+    background-color: rgb(139, 224, 127);
+    padding: 5px;
+    border-radius: 100px;
+    font-weight: bold;
+    margin: 4px;
+    cursor: pointer;
+}
+
+.checkOutContainer {
+    display: grid;
+    grid-template-columns: 65% 20% 15%;
+    grid-template-rows: 80px;
+    align-items: center;
+    align-content: center;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    top: auto;
+    background-color: rgb(190, 201, 197);
+}
+
+.checkOutContainer p, div {
+    font-family: 'Courier New', Courier, monospace;
+    font-size: large;
+    font-stretch: expanded;
+}
+
+.voucherContainer, .grandTotalContainer {
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+.checkoutButton {
+    display: flex;
+    align-items: center;
+    background-color: rgb(72, 79, 80);
+    color: white;
+    cursor: pointer;
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+
+.voucherContainer select,
+.voucherContainer option {
+    padding: 5px;
+    width: 30%;
+    height: 30px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 600px) {
+    img {
+        width: 50%;
+        height: auto !important;
+    }
+
+    .yourCart h1 {
+        font-size: 2.5rem;
+    }
+
+    .cartContainerHeader div,
+    .cartContainerBody div {
+        font-size: smaller;
+    }
+
+    .cartDecreaseButton,
+    .cartQuantityValue,
+    .cartIncreaseButton {
+        font-size: smaller;
+    }
+
+    .voucherContainer select,
+    .voucherContainer option {
+        font-size: smaller;
+    }
+
+    .checkoutButton a {
+        font-size: smaller;
+    }
+
+    .cartContainerHeader, .bigBigContainer, .cartContainerBody {
+        width: 100%;
+    }
+
+    .cartContainerHeader {
+        display: grid;
+        grid-template-columns: 35% 25% 15% 25%;
+    }
+
+    .cartContainerBody {
+        display: grid;
+        grid-template-columns: 25% 10% 25% 15% 25%;
+        margin: 0px;
+    }
+
+    .cartContainerBody {
+        margin-left: 0px;
+        margin-right: 0px;
+        max-width: 100vw;
+    }
+
+    .cartUpperIcon img {
+        width: 45%;
+        height: auto;
+    }
+}

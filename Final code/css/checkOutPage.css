@@ -1,0 +1,164 @@
+/* reset.css */
+/* This file contains CSS reset styles to normalize browser inconsistencies */
+
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    vertical-align: baseline;
+}
+
+/* index.css */
+/* Your styles for index page */
+/* Add your styles here */
+
+/* checkOutPage.css */
+/* Styles for the checkout page */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: auto;
+}
+
+.checkoutHeader {
+    background-color: #b4f7e8;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #ccc;
+}
+.checkoutPageLogo a {
+    font-size: 40px;
+}
+.checkoutUpperIcon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between  ;
+}
+
+
+.checkoutUpperIcon a {
+    margin-right: 20px;
+}
+
+.checkoutPageLogo {
+    font-size: 24px;
+}
+
+.checkOutPage {
+    margin: auto;
+    width: 50%;
+}
+
+.checkoutForm {
+    flex: 1;
+    background-color: #e6e6e6;
+    padding: 20px;
+    margin-right: 20px;
+    margin: auto;
+}
+.checkoutForm h5 {
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.checkoutForm form {
+    display: grid;
+    grid-template-columns: 50% 50%;
+}
+.checkoutForm input {
+    margin-bottom: 10px;
+}
+
+.itemImg img:hover {
+    transform: scale(1.1);
+}
+
+.orderSummary {
+    flex: 1;
+    background-color: #cbf7cd;
+    padding: 20px;
+}
+
+.itemList {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    align-items: center;
+    background-color: #ccc;
+    margin-bottom: 5px;
+}
+
+.itemList:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.itemImg img {
+    width: 100px;
+    height: 100px;
+}
+
+.itemName {
+    margin-top: 1px;
+}
+
+.itemPrice, .itemQty {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.orderTotal {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+
+
+.placeOrder {
+    background-color: #007bff;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    margin: 10px auto;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    width: 30%;
+}
+
+.placeOrder:hover {
+    background-color: #0056b3;
+}
+.paymentDetails{
+    display: grid;
+    grid-template-columns: 49% 1% 50%;
+    margin-top: 10px;
+    grid-template-rows: 50px 50px 50px 50px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 500;
+} 
+.paymentDetails .value {
+    display: flex;
+    justify-content: right;
+}
+
+
+@media (max-width: 768px) {
+    body {
+        width: 100%;
+    }
+   .checkOutPage {
+    width: 100%;
+    }
+   .checkoutForm {
+    width: 100%;
+    }
+   .orderSummary {
+    width: 100%;
+    }
+   .itemList {
+    width: 100%;
+    }
+}

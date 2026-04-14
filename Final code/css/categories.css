@@ -1,0 +1,94 @@
+@charset "utf-8";
+
+/*
+    Assignment
+    Each categories with subcategories layout styles
+    Filename: categories.css
+
+
+*/
+
+main>h1{
+    font-size: 80px;
+    text-align:center;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+    padding-top:0.3em; 
+    padding-bottom:0.2em;
+    letter-spacing: 50px; 
+    text-shadow: 4px 4px rgb(128, 126, 126);   
+}
+
+main>div{
+    width:84%;
+    margin-left:auto;
+    margin-right:auto;
+    padding-top:1.2em;
+    font-size:24px;
+    text-align:center;
+    font-weight:600;
+    line-height:1.5em;
+    font-family:alegreya, Georgia, 'Times New Roman', Times, serif;
+    color:rgba(0,0,0,0.75);
+
+}
+
+.categories>h1{
+    font-size:23px;
+    font-family:Alegreya, Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.categories>p {
+    font-size:17px;
+    line-height:30px;
+    padding-top:5px;
+    font-family:Alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-weight:bold;
+    color:rgba(25, 25, 25,0.85);
+}
+
+.viewMore{
+    font-size:12px;
+    font-style:italic;
+    padding-top:0.5em;
+    color:rgba(25, 25, 25,0.6)
+}
+
+.viewMore:hover{
+    font-size:14px;
+    font-style:italic;
+    padding-top:0.2em;
+    color:white;
+}
+
+.categories{
+    width:70%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:3em;
+    margin-bottom:3em;
+    padding-left:5%;
+    padding-right:5%;
+    border:1.5px solid rgba(0,0,0,0.8);
+    border-radius:25px;
+    height:13em;
+    text-align:center;
+    background-color: rgba(156,175,136,0.5);
+    transform:scale(1.1) translateY(0px);
+    transition: 0.3s;
+}
+
+.categories:hover{
+    width:74%;
+    margin-left:auto;
+    margin-right:auto;
+    margin-top:2em;
+    margin-bottom:2em;
+    padding-left:6%;
+    padding-right:6%;
+    border:2px solid black;
+    border-radius:25px;
+    height:15em;
+    text-align:center;
+    background-color: rgb(156,175,136);
+}
+

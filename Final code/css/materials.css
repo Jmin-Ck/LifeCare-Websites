@@ -1,0 +1,192 @@
+/* Author: Chak Jia Min
+   Filename: Materials css */
+   
+.materials h1, .ingredients h1{
+    font-size: 90px;
+    margin-top: 30px;
+}
+
+.materials h3{
+    text-align: center;
+    padding-bottom: 50px;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;;
+}
+
+/* Video */
+.materials video{
+    display: block;
+    width: 100%;
+    padding: 10px 90px;
+    margin-bottom: 10px;
+}
+
+/* Images & Contents */
+.materials-desp{
+    display: grid;
+    place-items: center;
+}
+
+.row{
+    width: 80%;
+    max-width: 1024px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-gap: 50px 10px;
+}
+
+.row .left{
+    overflow: hidden;
+}
+
+.row .left img{
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+}
+
+.row .right{
+    display: flex;
+    align-items: center;
+}
+
+.row .right .desp{
+    padding-left: 20px;
+}
+
+
+.row .right .desp p{
+    font-size: 1.5em;
+    line-height: 1.2em;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+}
+
+/* Natural Ingredients */
+.materials-cont{
+    display: flex;
+    justify-content: center;
+}
+
+.materials-cont1{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+.materials-cont1 .card{
+    width: 350px;
+    position: relative;
+    height: 400px;
+    background-color: #F0F0F0;
+    margin: 40px 20px;
+    padding: 20px 15px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0.5px 10px #E6E6E6;
+    transition: 0.3s ease-in-out;
+}
+
+.materials-cont1 .card .img-box{
+    position: relative;
+    width: 300px;
+    height: 260px;
+    top: -60px;
+    left: 10px;
+    box-shadow: 0 5px 20px rgba(0,0,0,1,2);
+}
+
+.materials-cont1 .card .img-box h2{
+    text-align: center;
+    padding-top: 20px;
+}
+.materials-cont1 .card .img-box p{
+    padding-top: 10px;
+}
+
+.materials-cont .card .img-box img{
+    max-width: 100%;
+    border-radius: 10px;
+}
+
+.img-box:hover img{
+    transform: scale(1.1);
+}
+
+.buttons{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 30px;
+}
+
+.btns .btn{
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    padding: 15px 35px;
+    height: 60px;
+    width: 200px;
+    margin: 17px 50px;
+    border-radius: 15px;
+    border: 3px solid #758467;
+    font-family: alegreya, Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.3em;
+    font-weight: bolder;
+    background: linear-gradient(90deg, rgba(156,175,136,1) 0%, rgba(195,209,140,1) 36%, rgba(252,241,216,1) 100%);
+    box-shadow: inset 0 0 0 0 #E4EB9C;
+    transition: ease-out 0.3s;
+    outline: none;
+}
+
+.btn:hover{
+    box-shadow: inset 200px 0 0 0 #E4EB9C;
+}
+
+@media only screen and (max-width: 480px){
+    .materials-cont1{
+        padding: 10px;
+    }
+
+    .materials-cont1 .card{
+        width: 300px;
+        margin: 40px 0px;
+        padding: 20px 10px;
+    }
+
+    .materials-cont1 .card .img-box{
+        width: 250px;
+    }
+
+    video{
+        padding:15px;
+    }
+
+    .materials h1, .ingredients h1{
+        font-size: 3.5em;
+    }
+
+    .btns .btn{
+        margin: 20px 19px;
+    }
+
+    .materials video{
+        padding: 10px 30px;
+    }
+
+}
+
+@media (max-width: 991px){
+    .row .right .desp{
+        padding-left: 0px;
+    }
+}
+
+@media (max-width: 768px){
+    .row{
+        width: 90%;
+        grid-template-columns: 1fr;
+    }
+}
